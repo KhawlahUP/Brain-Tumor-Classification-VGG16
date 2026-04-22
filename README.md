@@ -16,12 +16,14 @@ The project leverages the **VGG-16** Convolutional Neural Network (CNN) architec
 
 ## Visual Insights
 ### Model Interpretability (Saliency Maps)
-![Saliency Maps](images/saliency_map.png)
-*Figure: The highlights show the specific regions prioritized by the model during classification.*
+![Saliency Maps](Images/saliency_map.png)
+
+The highlights show the specific regions prioritized by the model during classification.*
 
 ### Performance Evaluation
-![Confusion Matrix](images/confusion_matrix.png)
-*Figure: Confusion Matrix showing the model's high precision in distinguishing between classes.*
+![Confusion Matrix](Images/confusion_matrix.png)
+
+Confusion Matrix showing the model's high precision in distinguishing between classes.*
 
 ## Repository Contents
 * `Research_Paper.pdf`: The full academic study and literature review.
